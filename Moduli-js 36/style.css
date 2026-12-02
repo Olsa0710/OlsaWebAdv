@@ -1,0 +1,23 @@
+.clciked{
+    width: 150px;
+    height: 150px;
+    padding: 20px;
+    background-color: pink;
+}
+
+#square{
+    width: 100px;
+    height: 100px;
+    background:pink;
+    color: black;
+}
+
+.testing{
+    width: 100px;
+    height: 100px;
+    background:pink;
+    color: black;
+    position: relative;
+    left: 50px;
+    top: 50px;
+}
