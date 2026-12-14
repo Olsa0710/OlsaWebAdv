@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Hub | Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Hub</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="planner.html">Study Planner</a>
+            <a href="resources.html">Resources</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Your Study Planner</h2>
+
+            <p>
+                Plan your school week, organize your homework
+                and keep track of your assignments.
+            </p>
+
+            <p>
+                A good study plan helps you stay focused
+                and complete your work on time.
+            </p>
+        </section>
+
+        <section>
+            <h2>Add Homework</h2>
+
+            <p>
+                Enter your assignment details below.
+            </p>
+
+            <form id="homeworkForm">
+
+                <label for="task">Homework or Assignment:</label>
+                <input
+                    type="text"
+                    id="task"
+                    name="task"
+                    placeholder="Enter your homework"
+                    required
+                >
+
+                <label for="subject">Subject:</label>
+
+                <select id="subject" name="subject" required>
+                    <option value="">Choose a subject</option>
+                    <option value="Mathematics">Mathematics</option>
+                    <option value="English">English</option>
+                    <option value="Informatics">Informatics</option>
+                    <option value="Biology">Biology</option>
+                    <option value="History">History</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="date">Due Date:</label>
+
+                <input
+                    type="date"
+                    id="date"
+                    name="date"
+                    required
+                >
+
+                <button type="submit">Add Task</button>
+
+            </form>
+
+            <div id="taskList"></div>
+        </section>
+
+        <section>
+            <h2>Weekly Timetable</h2>
+
+            <p>
+                Here is an example of a weekly school schedule.
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Subject 1</th>
+                        <th>Subject 2</th>
+                        <th>Subject 3</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>Mathematics</td>
+                        <td>English</td>
+                        <td>Informatics</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>Biology</td>
+                        <td>History</td>
+                        <td>Mathematics</td>
+                    </tr>
+
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>English</td>
+                        <td>Informatics</td>
+                        <td>Biology</td>
+                    </tr>
+
+                    <tr>
+                        <td>Thursday</td>
+                        <td>History</td>
+                        <td>Mathematics</td>
+                        <td>English</td>
+                    </tr>
+
+                    <tr>
+                        <td>Friday</td>
+                        <td>Informatics</td>
+                        <td>Biology</td>
+                        <td>History</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="card-section">
+            <h2>Study Tips</h2>
+
+            <article>
+                <h3>Plan Ahead</h3>
+                <p>
+                    Write down your assignments before
+                    starting your week.
+                </p>
+            </article>
+
+            <article>
+                <h3>Stay Focused</h3>
+                <p>
+                    Choose a quiet place where you
+                    can concentrate on your studies.
+                </p>
+            </article>
+
+            <article>
+                <h3>Review Your Lessons</h3>
+                <p>
+                    Spend time reviewing what you
+                    learned in class.
+                </p>
+            </article>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student Hub. All rights reserved.</p>
+    </footer>
+<script src="main.js"></script>
+</body>
+</html>
+
