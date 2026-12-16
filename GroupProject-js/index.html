@@ -4,89 +4,82 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Hub | Home</title>
+    <title>Home - Student Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>Student Hub</h1>
+<aside class="sidebar">
+    <a class="logo" href="index.html"><i class="fa-solid fa-graduation-cap"></i> Student<span>Hub</span></a>
+    <p class="menu-title">MENU</p>
+    <nav>
+        <a class="nav-link active" href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+        <a class="nav-link" href="planner.html"><i class="fa-solid fa-calendar-check"></i> Study Planner</a>
+        <a class="nav-link" href="resources.html"><i class="fa-solid fa-book-open"></i> Resources</a>
+        <a class="nav-link" href="goals.html"><i class="fa-solid fa-bullseye"></i> My Goals</a>
+        <a class="nav-link" href="notes.html"><i class="fa-solid fa-note-sticky"></i> My Notes</a>
+        <a class="nav-link" href="about.html"><i class="fa-solid fa-users"></i> About Us</a>
+    </nav>
+    <div class="sidebar-bottom">Learn. Plan. Achieve.</div>
+</aside>
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="planner.html">Study Planner</a>
-            <a href="resources.html">Resources</a>
-        </nav>
-    </header>
+<header class="mobile-header">
+    <a class="logo" href="index.html"><i class="fa-solid fa-graduation-cap"></i> Student<span>Hub</span></a>
+    <button id="menuButton"><i class="fa-solid fa-bars"></i></button>
+</header>
 
-    <main>
+<main class="main">
+    <div class="topline">
+        <span>STUDENT DASHBOARD</span>
+        <span id="today"></span>
+    </div>
 
-        <section>
-            <h2>Welcome to Student Hub!</h2>
+    <section class="hero">
+        <h1>Make today a productive one.</h1>
+        <p>Plan your work, focus on your studies and keep everything organised in one place.</p>
+        <a href="planner.html" class="button">Open Study Planner</a>
+    </section>
 
-            <p>
-                Your personal space to organize your school life,
-                manage homework and discover new learning resources.
-            </p>
+    <h2>Welcome to Student Hub</h2>
+    <p class="intro">Everything you need to organise your school life.</p>
 
-            <p>
-                Stay organized, improve your knowledge and make
-                studying easier every day.
-            </p>
+    <div class="cards">
+        <div class="card">
+            <i class="fa-solid fa-calendar-check"></i>
+            <h3><a href="planner.html">Study Planner</a></h3>
+            <p>Organise homework and your timetable.</p>
+        </div>
 
-            <a href="planner.html">Start Planning</a>
-        </section>
+        <div class="card">
+            <i class="fa-solid fa-bullseye"></i>
+            <h3><a href="goals.html">My Goals</a></h3>
+            <p>Set goals and mark them complete.</p>
+        </div>
 
-        <section class="card-section">
-            <h2>What Can You Do Here?</h2>
+        <div class="card">
+            <i class="fa-solid fa-note-sticky"></i>
+            <h3><a href="notes.html">My Notes</a></h3>
+            <p>Save important school notes.</p>
+        </div>
 
-            <article>
-                <h3>Homework</h3>
-                <p>
-                    Keep track of your homework and assignments
-                    so you never forget an important task.
-                </p>
-                <a href="planner.html">View Planner</a>
-            </article>
+        <div class="card">
+            <i class="fa-solid fa-book-open"></i>
+            <h3><a href="resources.html">Resources</a></h3>
+            <p>Find useful learning websites.</p>
+        </div>
 
-            <article>
-                <h3>Study Schedule</h3>
-                <p>
-                    Organize your weekly timetable and
-                    manage your study time.
-                </p>
-                <a href="planner.html">View Schedule</a>
-            </article>
+        <div class="card">
+            <i class="fa-solid fa-users"></i>
+            <h3><a href="about.html">About Us</a></h3>
+            <p>Learn more about Student Hub.</p>
+        </div>
+    </div>
 
-            <article>
-                <h3>Learning Resources</h3>
-                <p>
-                    Discover useful websites and educational
-                    materials to improve your skills.
-                </p>
-                <a href="resources.html">Explore Resources</a>
-            </article>
-        </section>
+    <footer>© <span id="year"></span> Student Hub</footer>
+</main>
 
-        <section>
-            <h2>Study Smarter Every Day</h2>
-
-            <p>
-                Good organization can make studying easier.
-                Use Student Hub to plan your tasks, follow
-                your schedule and find helpful learning materials.
-            </p>
-
-            <a href="resources.html">Explore Learning Resources</a>
-        </section>
-
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Student Hub. All rights reserved.</p>
-    </footer>
-
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="main.js"></script>
 </body>
 </html>
-

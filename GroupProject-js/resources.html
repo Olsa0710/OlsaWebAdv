@@ -4,173 +4,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Hub | Resources</title>
+    <title>Resources - Student Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>Student Hub</h1>
+<aside class="sidebar">
+    <a class="logo" href="index.html"><i class="fa-solid fa-graduation-cap"></i> Student<span>Hub</span></a>
+    <p class="menu-title">MENU</p>
+    <nav>
+        <a class="nav-link" href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+        <a class="nav-link" href="planner.html"><i class="fa-solid fa-calendar-check"></i> Study Planner</a>
+        <a class="nav-link active" href="resources.html"><i class="fa-solid fa-book-open"></i> Resources</a>
+        <a class="nav-link" href="goals.html"><i class="fa-solid fa-bullseye"></i> My Goals</a>
+        <a class="nav-link" href="notes.html"><i class="fa-solid fa-note-sticky"></i> My Notes</a>
+        <a class="nav-link" href="about.html"><i class="fa-solid fa-users"></i> About Us</a>
+    </nav>
+    <div class="sidebar-bottom">Learn. Plan. Achieve.</div>
+</aside>
 
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="planner.html">Study Planner</a>
-            <a href="resources.html">Resources</a>
-        </nav>
-    </header>
+<header class="mobile-header">
+    <a class="logo" href="index.html"><i class="fa-solid fa-graduation-cap"></i> Student<span>Hub</span></a>
+    <button id="menuButton"><i class="fa-solid fa-bars"></i></button>
+</header>
 
-    <main>
+<main class="main">
+    <div class="topline">
+        <span>STUDENT DASHBOARD</span>
+        <span id="today"></span>
+    </div>
 
-        <section>
-            <h2>Learning Resources</h2>
+    <h1>Learning Resources</h1>
+    <p class="intro">Discover useful websites to help you learn and improve.</p>
 
-            <p>
-                Discover useful websites, educational videos
-                and learning materials to help you improve
-                your knowledge.
-            </p>
+    <div class="cards">
+        <div class="card">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h3>Khan Academy</h3>
+            <p>Learn mathematics, science and many other subjects.</p>
+            <a class="button" href="https://www.khanacademy.org/" target="_blank" rel="noopener">Visit Website</a>
+        </div>
 
-            <p>
-                Learning something new every day can help
-                you develop useful skills for the future.
-            </p>
-        </section>
+        <div class="card">
+            <i class="fa-solid fa-book"></i>
+            <h3>W3Schools</h3>
+            <p>Learn HTML, CSS, JavaScript and web development.</p>
+            <a class="button" href="https://www.w3schools.com/" target="_blank" rel="noopener">Visit Website</a>
+        </div>
 
-        <section class="card-section">
-            <h2>Useful Websites</h2>
+        <div class="card">
+            <i class="fa-solid fa-language"></i>
+            <h3>Duolingo</h3>
+            <p>Practise languages and learn new vocabulary.</p>
+            <a class="button" href="https://www.duolingo.com/" target="_blank" rel="noopener">Visit Website</a>
+        </div>
 
-            <article>
-                <h3>Khan Academy</h3>
+        <div class="card">
+            <i class="fa-solid fa-code"></i>
+            <h3>MDN Web Docs</h3>
+            <p>Explore web development guides and tutorials.</p>
+            <a class="button" href="https://developer.mozilla.org/" target="_blank" rel="noopener">Visit Website</a>
+        </div>
 
-                <p>
-                    Learn mathematics, science and many
-                    other subjects through free lessons.
-                </p>
+        <div class="card">
+            <i class="fa-solid fa-video"></i>
+            <h3>YouTube Learning</h3>
+            <p>Find educational videos and helpful lessons.</p>
+            <a class="button" href="https://www.youtube.com/education" target="_blank" rel="noopener">Visit Website</a>
+        </div>
 
-                <a href="https://www.khanacademy.org/"
-                    target="_blank">Visit Website</a>
-            </article>
+        <div class="card">
+            <i class="fa-solid fa-book-open"></i>
+            <h3>BBC Bitesize</h3>
+            <p>Explore school subjects with simple explanations.</p>
+            <a class="button" href="https://www.bbc.co.uk/bitesize" target="_blank" rel="noopener">Visit Website</a>
+        </div>
+    </div>
 
-            <article>
-                <h3>W3Schools</h3>
+    <footer>© <span id="year"></span> Student Hub</footer>
+</main>
 
-                <p>
-                    Learn HTML, CSS and JavaScript through
-                    simple examples and tutorials.
-                </p>
-
-                <a href="https://www.w3schools.com/"
-                    target="_blank">Visit Website</a>
-            </article>
-
-            <article>
-                <h3>BBC Bitesize</h3>
-
-                <p>
-                    Find educational materials and revision
-                    resources for different school subjects.
-                </p>
-
-                <a href="https://www.bbc.co.uk/bitesize"
-                    target="_blank">Visit Website</a>
-            </article>
-        </section>
-
-        <section class="card-section">
-            <h2>Study Tips</h2>
-
-            <article>
-                <h3>Stay Organized</h3>
-                <p>
-                    Keep your homework and school
-                    materials organized.
-                </p>
-            </article>
-
-            <article>
-                <h3>Take Breaks</h3>
-                <p>
-                    Take short breaks while studying
-                    to stay focused.
-                </p>
-            </article>
-
-            <article>
-                <h3>Practice Regularly</h3>
-                <p>
-                    Review your lessons regularly
-                    to remember information.
-                </p>
-            </article>
-        </section>
-
-        <section>
-            <h2>Learn HTML</h2>
-
-            <p>
-                Want to learn how websites are created?
-                Watch this beginner-friendly HTML tutorial
-                from freeCodeCamp.
-            </p>
-
-            <iframe
-                width="100%"
-                height="400"
-                src="https://www.youtube.com/embed/kUMe1FH4CHE"
-                title="Learn HTML Full Tutorial for Beginners"
-                allowfullscreen>
-            </iframe>
-
-            <p>
-                You can also watch the lesson directly on YouTube.
-            </p>
-
-            <a href="https://www.youtube.com/watch?v=kUMe1FH4CHE"
-                target="_blank">Watch on YouTube</a>
-        </section>
-
-        <section>
-            <h2>Learning and Education</h2>
-
-            <p>
-                Studying helps us develop new skills,
-                improve our knowledge and prepare for our future.
-            </p>
-
-            <img
-                src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=900"
-                alt="Student studying at a desk"
-                width="100%"
-            >
-        </section>
-
-        <section class="card-section">
-            <h2>Why Is Studying Important?</h2>
-
-            <article>
-                <h3>Improve Your Knowledge</h3>
-                <p>
-                    Learn something new and develop
-                    your understanding every day.
-                </p>
-            </article>
-
-            <article>
-                <h3>Build Good Habits</h3>
-                <p>
-                    Regular studying helps you become
-                    more organized and responsible.
-                </p>
-            </article>
-        </section>
-
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Student Hub. All rights reserved.</p>
-    </footer>
-
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="main.js"></script>
 </body>
 </html>
-

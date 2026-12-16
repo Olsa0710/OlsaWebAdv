@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Notes - Student Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+    <a class="logo" href="index.html"><i class="fa-solid fa-graduation-cap"></i> Student<span>Hub</span></a>
+    <p class="menu-title">MENU</p>
+    <nav>
+        <a class="nav-link" href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+        <a class="nav-link" href="planner.html"><i class="fa-solid fa-calendar-check"></i> Study Planner</a>
+        <a class="nav-link" href="resources.html"><i class="fa-solid fa-book-open"></i> Resources</a>
+        <a class="nav-link" href="goals.html"><i class="fa-solid fa-bullseye"></i> My Goals</a>
+        <a class="nav-link active" href="notes.html"><i class="fa-solid fa-note-sticky"></i> My Notes</a>
+        <a class="nav-link" href="about.html"><i class="fa-solid fa-users"></i> About Us</a>
+    </nav>
+    <div class="sidebar-bottom">Learn. Plan. Achieve.</div>
+</aside>
+
+<header class="mobile-header">
+    <a class="logo" href="index.html"><i class="fa-solid fa-graduation-cap"></i> Student<span>Hub</span></a>
+    <button id="menuButton"><i class="fa-solid fa-bars"></i></button>
+</header>
+
+<main class="main">
+    <div class="topline">
+        <span>STUDENT DASHBOARD</span>
+        <span id="today"></span>
+    </div>
+
+    <h1>My Notes</h1>
+    <p class="intro">Write down important information and keep your ideas organised.</p>
+
+    <div class="panel">
+        <h2>Create a note</h2>
+
+        <form id="noteForm">
+            <label>Note title
+                <input type="text" id="noteTitle" placeholder="Example: Biology notes" required>
+            </label>
+
+            <label>Note content
+                <textarea id="noteContent" rows="5" placeholder="Write your notes here..." required></textarea>
+            </label>
+
+            <button type="submit" class="button">Save Note</button>
+        </form>
+    </div>
+
+    <div class="panel">
+        <h2>Saved Notes</h2>
+        <div id="notesList"></div>
+    </div>
+
+    <footer>© <span id="year"></span> Student Hub</footer>
+</main>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
